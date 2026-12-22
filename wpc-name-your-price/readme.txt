@@ -2,10 +2,10 @@
 Contributors: wpclever
 Donate link: https://wpclever.net
 Tags: woocommerce, wpc, name price, open price, custom price
-Tested up to: 7.1
-Stable tag: 3.0.0
+Tested up to: 7.2
+Stable tag: 3.0.1
 License: GPLv2 or later
-License URI: http://www.gnu.org/licenses/gpl-2.0.html
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 A simple plugin for enabling open pricing and letting your customers request a preferred price to pay or make a donation of their choice.
 
@@ -56,6 +56,9 @@ Please try other plugins from us:
 4. Go to WPClever > Name Your Price to make your customization
 
 == Changelog ==
+
+= 3.0.1 =
+* Fixed: Validate price input on losing focus instead of while typing
 
 = 3.0.0 =
 * Updated: Optimized the code

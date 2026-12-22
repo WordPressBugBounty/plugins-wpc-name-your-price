@@ -1,8 +1,6 @@
 'use strict';
 
 (function($) {
-  var woonp_timeout = null;
-
   $(function() {
     $('.woonp-input').each(function() {
       woonp_init($(this));
@@ -49,11 +47,18 @@
     }
   });
 
-  $(document).on('keyup click', '.woonp-input', function() {
-    var $this = $(this);
+  $(document).on('focusout', '.woonp-input', function() {
+    woonp_init($(this));
+  });
 
-    if (woonp_timeout != null) clearTimeout(woonp_timeout);
-    woonp_timeout = setTimeout(woonp_init, 1000, $this);
+  $(document).on('keydown', '.woonp-input', function(e) {
+    if (e.originalEvent && e.originalEvent.isComposing) {
+      return;
+    }
+
+    if (e.key === 'Enter' || e.which === 13) {
+      woonp_init($(this));
+    }
   });
 
   function woonp_init($input) {
